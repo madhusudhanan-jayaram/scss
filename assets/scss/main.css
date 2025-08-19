@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Kaisei+HarunoUmi&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+}
+
+html,
+body {
+  background-color: #27b070;
+  font-family: "Roboto", sans-serif;
+}
+
+.welcome-card {
+  background-color: #27b070;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}/*# sourceMappingURL=main.css.map */

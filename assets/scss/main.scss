@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Kaisei+HarunoUmi&display=swap");
+
+// Variables
+$app-color: #27b070;
+$font-roboto: "Roboto", sans-serif;
+$font-size: 14px;
+$font-weight: "400", "500";
+$alert-colors: ();
+
+// Global reset
+* {
+  margin: 0;
+  padding: 0;
+  font-size: $font-size;
+}
+
+html,
+body {
+  background-color: $app-color;
+  font-family: $font-roboto;
+}
+
+.welcome-card {
+  background-color: $app-color;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
